@@ -1,0 +1,3 @@
+Welcome to the community-website wiki!
+
+Nested Loop, an innovative community, serving as a vibrant ecosystem for tech enthusiasts and professionals, all united by the common goal of creating impactful technology solutions for NGOs in Africa. Nested-loop’s unique proposition lies in its ability to coordinate fundraising efforts and secure financial support from multiple sources while Nested Loop handles the technical execution.
